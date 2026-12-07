@@ -15,7 +15,7 @@ export default function ParaderoPrivacyEnglish() {
         lang: "en",
         eyebrow: "Paradero · A digital public good by Croma",
         title: "Your privacy, in a few words.",
-        updated: "Updated November 8, 2026.",
+        updated: "Updated December 6, 2026.",
         other: { label: "Español", href: "/paradero/privacidad" },
         sections: [
           { title: "You don't have an account", body: "Paradero doesn't ask for your email, phone, ID or name. There is no sign-up or sign-in." },
@@ -27,10 +27,12 @@ export default function ParaderoPrivacyEnglish() {
             title: "What stays on your phone",
             body: "Your saved stops and routes, their nicknames and your appearance and language settings live only on your phone. If you delete the app, they are deleted.",
           },
+          { title: "Your fare card", body: "When you hold the card to the phone, it is read on your phone. If you check the balance with the number, we send it to our server only to fetch the balance, and we do not keep it. If you choose to save the number, it stays on your phone only." },
           {
             title: "Reports",
             body: "If you report a problem, the text you write is published on GitHub so anyone can follow it. Before publishing we hide emails, phone numbers and ID numbers. We don't store who sent it. To limit abuse, our server briefly counts how many reports come from the same connection, in memory only.",
           },
+          { title: "App errors", body: "If the app fails, it sends our server the error message, the screen it happened on, the app version and the phone's system, and it stays in the server's logs. It carries no location, no card and nothing that says who you are." },
           { title: "No ads or tracking", body: "Paradero has no ads, uses no third-party analytics and never sells or shares data with anyone." },
           {
             title: "Where the data comes from",
